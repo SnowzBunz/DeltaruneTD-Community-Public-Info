@@ -3661,7 +3661,7 @@
   },
   {
     "name": "Firework Ralsei",
-    "modelName": "F_RALSEI",
+    "modelName": "FW_RALSEI",
     "rarity": "Legendary",
     "shiny": false,
     "value": 6700,
@@ -3671,7 +3671,7 @@
   },
   {
     "name": "Shiny Firework Ralsei",
-    "modelName": "SHINY_F_RALSEI",
+    "modelName": "SHINY_FW_RALSEI",
     "rarity": "Legendary",
     "shiny": true,
     "value": 32000,
@@ -4661,7 +4661,7 @@
   },
   {
     "name": "Chujin Ketsukane",
-    "modelName": "C_KET",
+    "modelName": "CH_KET",
     "rarity": "Unique",
     "shiny": false,
     "value": 32000,
@@ -4671,7 +4671,7 @@
   },
   {
     "name": "Shiny Chujin Ketsukane",
-    "modelName": "SHINY_C_KET",
+    "modelName": "SHINY_CH_KET",
     "rarity": "Unique",
     "shiny": true,
     "value": 130000,
