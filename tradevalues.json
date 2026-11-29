@@ -3820,7 +3820,7 @@
     "lastUpdated": "10/7/2026"
   },
   {
-    "name": "Grinch Susie",
+    "name": "Green Grouch Susie",
     "modelName": "G_SUSIE",
     "rarity": "Legendary",
     "shiny": false,
@@ -3830,7 +3830,7 @@
     "lastUpdated": "10/7/2026"
   },
   {
-    "name": "Shiny Grinch Susie",
+    "name": "Shiny Green Grouch Susie",
     "modelName": "SHINY_G_SUSIE",
     "rarity": "Legendary",
     "shiny": true,
@@ -4960,7 +4960,7 @@
     "lastUpdated": "10/7/2026"
   },
   {
-    "name": "Michael Myers Dess",
+    "name": "Masked Slasher Dess",
     "modelName": "M_M_DESS",
     "rarity": "Unique",
     "shiny": false,
@@ -4970,7 +4970,7 @@
     "lastUpdated": "10/7/2026"
   },
   {
-    "name": "Shiny Michael Myers Dess",
+    "name": "Shiny Masked Slasher Dess",
     "modelName": "SHINY_M_M_DESS",
     "rarity": "Unique",
     "shiny": true,
