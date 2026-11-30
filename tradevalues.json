@@ -5862,22 +5862,22 @@
   {
     "name": "???",
     "modelName": "DECEMBER_HOLIDAY",
-    "rarity": "Deity",
+    "rarity": "Hero",
     "shiny": false,
-    "value": 770000,
+    "value": 1200000,
     "demand": 6,
     "status": "Stable",
-    "lastUpdated": "10/7/2026"
+    "lastUpdated": "11/30/2026"
   },
   {
     "name": "Shiny ???",
     "modelName": "SHINY_DECEMBER_HOLIDAY",
-    "rarity": "Deity",
+    "rarity": "Hero",
     "shiny": true,
-    "value": 3100000,
+    "value": 4800000,
     "demand": 6,
     "status": "Stable",
-    "lastUpdated": "10/7/2026"
+    "lastUpdated": "11/30/2026"
   },
   {
     "name": "God Of Hyperdeath",
@@ -6022,22 +6022,22 @@
   {
     "name": "The Forgotten Man",
     "modelName": "T_FORGOTTEN_M",
-    "rarity": "Deity",
+    "rarity": "Hero",
     "shiny": false,
-    "value": 480000,
+    "value": 900000,
     "demand": 4,
     "status": "Stable",
-    "lastUpdated": "10/7/2026"
+    "lastUpdated": "11/30/2026"
   },
   {
     "name": "Shiny The Forgotten Man",
     "modelName": "SHINY_T_FORGOTTEN_M",
-    "rarity": "Deity",
+    "rarity": "Hero",
     "shiny": true,
-    "value": 1900000,
+    "value": 3600000,
     "demand": 4,
     "status": "Stable",
-    "lastUpdated": "10/7/2026"
+    "lastUpdated": "11/30/2026"
   },
   {
     "name": "Tobias Foxington",
